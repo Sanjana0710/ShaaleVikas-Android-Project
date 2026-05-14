@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#F2B84B</color>
+    <color name="background">#F6F8F7</color>
+    <color name="danger">#B3261E</color>
+    <color name="primary">#176B5B</color>
+    <color name="primary_dark">#0D3F36</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_main">#1C2522</color>
+    <color name="text_soft">#66736E</color>
+    <string name="app_name">Shaale-Vikas</string>
+    <string name="gcm_defaultSenderId" translatable="false">579033053540</string>
+    <string name="google_api_key" translatable="false">AIzaSyDE3gNbLRsfLRZF_lpjhnVqB9uCQ4vMsFY</string>
+    <string name="google_app_id" translatable="false">1:579033053540:android:4968ea0773c7ee6c9ea271</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDE3gNbLRsfLRZF_lpjhnVqB9uCQ4vMsFY</string>
+    <string name="google_storage_bucket" translatable="false">shaale-vikas-d461a.firebasestorage.app</string>
+    <string name="project_id" translatable="false">shaale-vikas-d461a</string>
+    <style name="Theme.ShaaleVikas" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:statusBarColor">@color/background</item>
+    </style>
+</resources>
